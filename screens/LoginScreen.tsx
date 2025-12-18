@@ -80,7 +80,7 @@ const LoginScreen: React.FC<Props> = ({ navigation }) => {
                 color={theme.colors.primary}
               />
             </View>
-            <Title style={styles.appName}>Aruvi Waiter App</Title>
+            <Title style={styles.appName}>Deepika Groups Waiter App</Title>
             {/* <Text style={styles.appSubtitle}>Manage orders with ease</Text> */}
           </View>
 
@@ -138,7 +138,7 @@ const LoginScreen: React.FC<Props> = ({ navigation }) => {
           {/* Footer Section */}
           <View style={styles.footerSection}>
             <Text style={styles.footer}>
-              Powered by Aruvi Restaurant Management
+              Powered by Deepika Groups Restaurant Management
             </Text>
           </View>
         </View>

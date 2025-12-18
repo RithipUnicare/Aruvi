@@ -1,5 +1,4 @@
-const BASE_URL =
-  'http://aruvi-salem-env.eba-ymet39eb.eu-north-1.elasticbeanstalk.com/v1';
+const BASE_URL = 'http://deepres.ap-south-1.elasticbeanstalk.com/';
 
 async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   const res = await fetch(`${BASE_URL}${path}`, {

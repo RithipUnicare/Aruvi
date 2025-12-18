@@ -160,7 +160,7 @@ const KOTScreen: React.FC<Props> = ({ route, navigation }) => {
       receiptText += '<C>----------------------------------------------</C>\n';
       receiptText += '\n';
 
-      receiptText += `<C>KUDIL NO : ${kudilId}     Date :${dayjs().format(
+      receiptText += `<C>TABLE NO : ${kudilId}     Date :${dayjs().format(
         'DD-MM-YY',
       )}  ${dayjs().format('HH:mm:ss')}</C>\n`;
       receiptText += '<C>----------------------------------------------</C>\n';
@@ -279,7 +279,7 @@ const KOTScreen: React.FC<Props> = ({ route, navigation }) => {
       >
         <View style={styles.headerContent}>
           <Title style={styles.headerTitle}>Kitchen Order Ticket</Title>
-          <Text style={styles.headerSubtitle}>Kudil {kudilId}</Text>
+          <Text style={styles.headerSubtitle}>Table {kudilId}</Text>
         </View>
         <Button
           icon="cog"

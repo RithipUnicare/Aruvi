@@ -92,7 +92,7 @@ const HomeScreen: React.FC<Props> = ({ route, navigation }) => {
           <Card.Content style={styles.cardContent}>
             <View style={styles.headerRow}>
               <View style={styles.titleContainer}>
-                <Title style={styles.title}>Kudil {item.id}</Title>
+                <Title style={styles.title}>Table {item.id}</Title>
                 <Text style={styles.subtitle}>
                   {isEmpty ? 'Available' : 'Occupied'}
                 </Text>

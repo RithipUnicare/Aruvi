@@ -244,7 +244,7 @@ const CartScreen: React.FC<Props> = ({ route, navigation }) => {
         ]}
       >
         <View>
-          <Title style={styles.headerTitle}>Kudil {kudilId}</Title>
+          <Title style={styles.headerTitle}>Table {kudilId}</Title>
           <Text style={styles.headerSubtitle}>{waiter.name}</Text>
         </View>
       </View>
